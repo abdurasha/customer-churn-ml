@@ -89,6 +89,30 @@ Current test-set results:
 
 The model is tuned toward recall-oriented churn detection, which is useful when the business goal is to catch more at-risk customers for retention outreach.
 
+## Visual Reports
+
+Generate all report images with:
+
+```bash
+python src/visualize.py
+```
+
+### Dashboard Preview
+
+![Customer churn dashboard preview](reports/dashboard_preview.png)
+
+### Dataset Overview
+
+![Customer churn dataset overview](reports/churn_overview.png)
+
+### Model Comparison
+
+![Customer churn model comparison](reports/model_comparison.png)
+
+### Confusion Matrix
+
+![Customer churn confusion matrix](reports/confusion_matrix.png)
+
 ## Resume Bullets
 
 - Built an end-to-end customer churn prediction pipeline using Python, pandas, scikit-learn, and Streamlit, covering data generation, preprocessing, model training, evaluation, and inference.
